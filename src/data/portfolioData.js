@@ -1,7 +1,7 @@
 const portfolioData = {
-  name: "Abhilash",
+  name: "Karthik",
   title: "Full Stack Developer",
-  photo: "/abhi_photo.png",
+  photo: "/karthik_photo.png",
   about: "I'm a passionate developer with a knack for creating beautiful, functional, and user-centered digital experiences. With a strong foundation in modern frontend technologies, I love turning complex problems into simple, elegant solutions. When I'm not coding, you can find me exploring the latest design trends or contributing to open-source projects.",
   projects: [
     {
@@ -42,10 +42,10 @@ const portfolioData = {
     "REST APIs",
   ],
   contact: {
-    email: "abhilashpajarla@gmail.com",
+    email: "karthikpajarla@gmail.com",
     social: {
-      github: "https://github.com/abhilash2606",
-      linkedin: "https://www.linkedin.com/in/abhilash2606/",
+      github: "https://github.com/sivakarthik1104",
+      linkedin: "https://www.linkedin.com/in/pajarla-karthik-908bb7308/",
     },
   },
 };
